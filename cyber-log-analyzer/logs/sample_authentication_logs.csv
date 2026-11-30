@@ -1,0 +1,18 @@
+timestamp,username,source_ip,event_type,status,device
+2026-11-27 08:15,employee01,192.168.1.10,login,success,Windows-PC-01
+2026-11-27 08:20,employee02,192.168.1.11,login,success,Windows-PC-02
+2026-11-27 08:25,employee01,192.168.1.10,login,failed,Windows-PC-01
+2026-11-27 08:26,employee01,192.168.1.10,login,failed,Windows-PC-01
+2026-11-27 08:27,employee01,192.168.1.10,login,failed,Windows-PC-01
+2026-11-27 08:28,employee01,192.168.1.10,login,success,Windows-PC-01
+2026-11-27 09:00,finance01,192.168.1.15,login,success,Finance-PC-01
+2026-11-27 09:10,admin01,203.0.113.45,login,failed,Unknown-Device
+2026-11-27 09:11,admin01,203.0.113.45,login,failed,Unknown-Device
+2026-11-27 09:12,admin01,203.0.113.45,login,failed,Unknown-Device
+2026-11-27 09:13,admin01,203.0.113.45,login,failed,Unknown-Device
+2026-11-27 09:14,admin01,203.0.113.45,login,failed,Unknown-Device
+2026-11-27 09:15,admin01,203.0.113.45,login,success,Unknown-Device
+2026-11-27 10:00,employee03,198.51.100.20,login,failed,Unknown-Device
+2026-11-27 10:02,employee04,198.51.100.20,login,failed,Unknown-Device
+2026-11-27 10:04,employee05,198.51.100.20,login,failed,Unknown-Device
+2026-11-27 10:30,employee02,192.168.1.11,login,success,Windows-PC-02
