@@ -1,5 +1,8 @@
+
 import io
 import csv
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 
@@ -35,7 +38,8 @@ st.info("Cybersecurity Log Analyzer dashboard initialized.")
 
 
 # Load default authentication logs
-df = pd.read_csv("logs/sample_authentication_logs.csv")
+PROJECT_DIR = Path(__file__).resolve().parent
+df = pd.read_csv(PROJECT_DIR / "logs" / "sample_authentication_logs.csv")
 
 
 # Allow users to upload authentication log files
